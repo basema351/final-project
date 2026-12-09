@@ -23,17 +23,6 @@ header h1 {
     margin: 0;
 }
 
-.icons {
-    position: absolute;
-    right: 30px;
-    display: flex;
-    gap: 20px;
-    color: #914e69;
-    font-size: 22px;
-}
-
-
-
 
 .hero {
     position: relative;
@@ -146,7 +135,41 @@ header h1 {
     font-size: 16px;
 }
 
-
+.categories-section {
+    width: 100%;
+    padding: 20px 15px;
+    display: flex;
+    justify-content: center;
+}
+.categories{
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 12px;
+}
+.cat-btn {
+    background-color: #f8dce6;
+    color: #914e69;
+    border: 2px solid #e7b5c8;
+    border-radius: 25px;
+    padding: 10px 22px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+.cat-btn:hover {
+    background-color: #f0bed2;
+    color: #6b2d47;
+    border-color: #d48ba8;
+    transform: translateY(-2px);
+    
+}
+.cat-btn.active {
+    background-color: #914e69;
+    color: #ffffff;
+    background-color: #914e69;
+}
 
 
 footer {
